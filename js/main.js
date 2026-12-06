@@ -9,15 +9,15 @@
    ===================================================================== */
 const PROJECTS=[
  {id:"notebank",title:"NoteBank",category:"Educational Technology",filter:"Web Development",description:"A student-focused platform concept for accessing academic notes, with course management, payment review, receipts and a student library.",technologies:["PHP","MySQL","JavaScript","HTML","CSS"],status:"Project / Live",
-  image:"/images/nb", liveUrl:"http://notebank101.zya.me/", sourceUrl:""},
+  image:"/images/nb.jpg", liveUrl:"http://notebank101.zya.me/", sourceUrl:""},
  {id:"novapay",title:"NovaPay",category:"Fintech / Product Concept",filter:"UI/UX",description:"A virtual-card and digital-wallet platform concept exploring wallet funding, card management and a premium user experience.",technologies:[],status:"Prototype available",
-  image:"/images/np", liveUrl:"", sourceUrl:""},
+  image:"/images/np.jpg", liveUrl:"", sourceUrl:""},
  {id:"vaultline",title:"Vaultline",category:"Fintech / Web",filter:"Web Development",description:"A financial-services website project focused on presenting a modern virtual-card experience.",technologies:[],status:"Project",
-  image:"/images/vc", liveUrl:"https://vaultlinecard.com/", sourceUrl:""},
+  image:"/images/vc.jpg", liveUrl:"https://vaultlinecard.com/", sourceUrl:""},
  {id:"beauty",title:"Beauty Lab Management System",category:"Business Software",filter:"Software",description:"Database-driven management system project for beauty-lab operations.",technologies:[],status:"Prototype available",
-  image:"/images/bs", liveUrl:"", sourceUrl:""},
+  image:"/images/bs.jpg", liveUrl:"", sourceUrl:""},
  {id:"metaverse",title:"Immersive Metaverse Retail Experience",category:"3D / Experiment",filter:"3D Experiments",description:"Immersive retail experience prototype exploring 3D web environments.",technologies:["A-Frame","Three.js","JavaScript"],status:"Prototype / Experiment",
-  image:"/images/gg", liveUrl:"https://aureumgallery.iceiy.com/", sourceUrl:""}
+  image:"/images/gg.jpg", liveUrl:"https://aureumgallery.iceiy.com/", sourceUrl:""}
 ]; 
 const SKILLS=["HTML","CSS","JavaScript","PHP","MySQL","WordPress","Git / GitHub","Three.js"];
 const SERVICES=[["Full-Stack Development","End-to-end web applications, from interface to database."],["Frontend Development","Responsive, accessible interfaces built with care."],["Backend Development","Server-side logic, authentication and integrations."],["Database Development","Clear schemas and reliable data handling."],["E-commerce Development","Product, cart and order flows with receipts."],["WordPress Development","Custom WordPress sites that are easy to manage."],["UI/UX Implementation","Turning designs into polished, working screens."],["3D Web Experiences","Interactive 3D scenes for the browser."]];
