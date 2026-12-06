@@ -8,24 +8,16 @@
    To ADD one, copy a block, paste it, and change the text.
    ===================================================================== */
 const PROJECTS=[
- {id:"notebank",title:"NoteBank",category:"Educational Technology",filter:"Web Development",description:"A student-focused platform concept for accessing academic notes, with course management, payment review, receipts and a student library.",technologies:["PHP","MySQL","JavaScript","HTML","CSS"],status:"Project",
-  image:"", liveUrl:"", sourceUrl:""},
- {id:"novapay",title:"NovaPay",category:"Fintech / Product Concept",filter:"UI/UX",description:"A virtual-card and digital-wallet platform concept exploring wallet funding, card management and a premium user experience.",technologies:[],status:"Concept / Prototype",
-  image:"", liveUrl:"", sourceUrl:""},
+ {id:"notebank",title:"NoteBank",category:"Educational Technology",filter:"Web Development",description:"A student-focused platform concept for accessing academic notes, with course management, payment review, receipts and a student library.",technologies:["PHP","MySQL","JavaScript","HTML","CSS"],status:"Project / Live",
+  image:"/images/nb", liveUrl:"http://notebank101.zya.me/", sourceUrl:""},
+ {id:"novapay",title:"NovaPay",category:"Fintech / Product Concept",filter:"UI/UX",description:"A virtual-card and digital-wallet platform concept exploring wallet funding, card management and a premium user experience.",technologies:[],status:"Prototype available",
+  image:"/images/np", liveUrl:"", sourceUrl:""},
  {id:"vaultline",title:"Vaultline",category:"Fintech / Web",filter:"Web Development",description:"A financial-services website project focused on presenting a modern virtual-card experience.",technologies:[],status:"Project",
-  image:"", liveUrl:"https://vaultlinecard.com/", sourceUrl:""},
- {id:"lmui",title:"LMUI Scholarships",category:"Education / Web",filter:"Web Development",description:"Scholarship website project with account creation and student-facing interface elements.",technologies:[],status:"Project",
-  image:"", liveUrl:"", sourceUrl:""},
- {id:"beauty",title:"Beauty Lab Management System",category:"Business Software",filter:"Software",description:"Database-driven management system project for beauty-lab operations.",technologies:[],status:"Project",
-  image:"", liveUrl:"", sourceUrl:""},
- {id:"tourism",title:"Tourism Website",category:"Web Development",filter:"Web Development",description:"Collaborative tourism website project. My contribution focused on the homepage and CSS.",technologies:[],status:"Group Project",
-  image:"", liveUrl:"", sourceUrl:""},
- {id:"swifthire",title:"SwiftHire Buea",category:"Recruitment / Product Concept",filter:"UI/UX",description:"Recruitment platform concept intended to connect job seekers and employers.",technologies:[],status:"Concept",
-  image:"", liveUrl:"", sourceUrl:""},
- {id:"ecom",title:"E-commerce Platform",category:"E-commerce",filter:"Web Development",description:"E-commerce project exploring product purchasing and automated order receipt emails.",technologies:[],status:"Project",
-  image:"", liveUrl:"", sourceUrl:""},
+  image:"/images/vc", liveUrl:"https://vaultlinecard.com/", sourceUrl:""},
+ {id:"beauty",title:"Beauty Lab Management System",category:"Business Software",filter:"Software",description:"Database-driven management system project for beauty-lab operations.",technologies:[],status:"Prototype available",
+  image:"/images/bs", liveUrl:"", sourceUrl:""},
  {id:"metaverse",title:"Immersive Metaverse Retail Experience",category:"3D / Experiment",filter:"3D Experiments",description:"Immersive retail experience prototype exploring 3D web environments.",technologies:["A-Frame","Three.js","JavaScript"],status:"Prototype / Experiment",
-  image:"", liveUrl:"", sourceUrl:""}
+  image:"/images/gg", liveUrl:"https://aureumgallery.iceiy.com/", sourceUrl:""}
 ]; 
 const SKILLS=["HTML","CSS","JavaScript","PHP","MySQL","WordPress","Git / GitHub","Three.js"];
 const SERVICES=[["Full-Stack Development","End-to-end web applications, from interface to database."],["Frontend Development","Responsive, accessible interfaces built with care."],["Backend Development","Server-side logic, authentication and integrations."],["Database Development","Clear schemas and reliable data handling."],["E-commerce Development","Product, cart and order flows with receipts."],["WordPress Development","Custom WordPress sites that are easy to manage."],["UI/UX Implementation","Turning designs into polished, working screens."],["3D Web Experiences","Interactive 3D scenes for the browser."]];
