@@ -25,8 +25,9 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const WA="https://wa.me/237652238804";
 /* theme */
 const root=document.documentElement,tb=$("#th");
-function setTheme(t,save){root.dataset.theme=t;tb.setAttribute("aria-label",t==="dark"?"Switch to light theme":"Switch to dark theme");$("#thp").setAttribute("d",t==="dark"?"M12 4V2m0 20v-2M4 12H2m20 0h-2M5.6 5.6 4.2 4.2m15.6 15.6-1.4-1.4M5.6 18.4l-1.4 1.4M19.8 4.2l-1.4 1.4M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z":"M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z");if(save){try{localStorage.setItem("wd-theme-v2",t)}catch(e){}}if(window.applyTheme)window.applyTheme()}
-try{const s=localStorage.getItem("wd-theme-v2");if(s==="dark")setTheme("dark")}catch(e){}
+function setTheme(t,save){root.dataset.theme=t;tb.setAttribute("aria-label",t==="dark"?"Switch to light theme":"Switch to dark theme");$("#thp").setAttribute("d",t==="dark"?"M12 4V2m0 20v-2M4 12H2m20 0h-2M5.6 5.6 4.2 4.2m15.6 15.6-1.4-1.4M5.6 18.4l-1.4 1.4M19.8 4.2l-1.4 1.4M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z":"M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z");if(save){try{localStorage.setItem("wd-theme-v3",t)}catch(e){}}if(window.applyTheme)window.applyTheme()}
+setTheme("dark");
+try{if(localStorage.getItem("wd-theme-v3")==="light")setTheme("light")}catch(e){}
 tb.onclick=()=>setTheme(root.dataset.theme==="dark"?"light":"dark",true);
 /* nav */
 const hd=$("#hd"),nav=$("#nav"),bg=$("#bg");
