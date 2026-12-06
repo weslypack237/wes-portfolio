@@ -150,3 +150,40 @@ footer li a{color:var(--mu);transition:color .3s,padding .3s}footer li a:hover{c
 }
 @media(max-width:620px){.stage{max-width:290px}.frame{max-width:260px;padding:10px}.tag{left:-8px;bottom:16px;padding:9px 13px;max-width:190px;font-size:13px}.tag b{font-size:15px}.lg{height:46px}.hero p.lead{font-size:19px}body{font-size:18px}section{padding:80px 0}.grid,.sk,.sv,.fg{grid-template-columns:1fr}.sk{grid-template-columns:1fr 1fr}.edu{grid-template-columns:1fr;padding:28px}form{padding:24px}.facts{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important;transition-delay:0s!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}h1 .ln>span{transform:none}.fade{opacity:1}.frame .ph{clip-path:none}.frame img{transform:none}.steps::after{transform:none}}
+
+/* ===== Interactive contact form ===== */
+form{position:relative;overflow:hidden;transition:box-shadow .5s,border-color .5s}
+form.in{animation:formFloat 7s ease-in-out 1.2s infinite}
+@keyframes formFloat{50%{transform:translateY(-8px)}}
+form:hover{border-color:var(--gold)}
+/* glow that follows the cursor */
+form::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(184,150,90,.16),transparent 65%)}
+form:hover::before{opacity:1}
+form>*{position:relative;z-index:1}
+/* staggered entrance */
+form.in .f,form.in .btn,form.in .note{animation:fieldIn .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--n,0)*110ms + 300ms)}
+form>:nth-child(1){--n:0}form>:nth-child(2){--n:1}form>:nth-child(3){--n:2}form>:nth-child(4){--n:3}form>:nth-child(5){--n:4}form>:nth-child(6){--n:5}
+@keyframes fieldIn{from{opacity:0;transform:translateY(22px)}}
+/* each field lifts + gold underline grows */
+.f{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.f:focus-within{transform:translateY(-5px)}
+.f::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,var(--gold),transparent);transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.f:focus-within::after{transform:scaleX(1)}
+.f:focus-within label{transform:translateX(4px)}
+/* gold tick when a field is filled correctly */
+.f::before{content:"✓";position:absolute;right:2px;top:22px;color:var(--gold);font-size:18px;transform:scale(0) rotate(-40deg);transition:transform .45s cubic-bezier(.3,1.6,.4,1)}
+.f.ok::before{transform:scale(1) rotate(0)}
+.f textarea{padding-right:26px}
+/* shake on error */
+form.in .f.bad{animation:shake .45s}
+@keyframes shake{20%{transform:translateX(-8px)}40%{transform:translateX(7px)}60%{transform:translateX(-5px)}80%{transform:translateX(3px)}}
+/* character counter */
+.count{position:absolute;right:0;bottom:-22px;font-size:13px;color:var(--mu);letter-spacing:.06em}
+.count.pop{animation:pop .3s}
+@keyframes pop{50%{transform:scale(1.25);color:var(--gold)}}
+/* button shine + arrow */
+#sb{position:relative;overflow:hidden}
+#sb::after{content:"→";margin-left:4px;transition:transform .35s}
+#sb:hover::after{transform:translateX(7px)}
+#sb::before{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-20deg);transition:left .8s}
+#sb:hover::before{left:130%}

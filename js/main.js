@@ -93,3 +93,17 @@ fm.onsubmit=e=>{e.preventDefault();let ok=true;
  (function loop(){requestAnimationFrame(loop);if(!vis||document.hidden)return;const t=(performance.now()-t0)/1000;
   g.rotation.y+=(t*.4+tx-g.rotation.y)*.05;core.rotation.y=-t*.8;ring.rotation.z=.3+t*.25;g.position.y=.3+Math.sin(t*.9)*.12;r.render(sc,cam)})();
 })();
+
+/* ===== Interactive contact form ===== */
+(function(){
+ const fm=document.getElementById("fm");if(!fm)return;
+ fm.addEventListener("pointermove",e=>{const r=fm.getBoundingClientRect();fm.style.setProperty("--mx",(e.clientX-r.left)+"px");fm.style.setProperty("--my",(e.clientY-r.top)+"px")});
+ const ta=document.getElementById("fmsg");ta.maxLength=500;
+ const c=document.createElement("span");c.className="count";c.textContent="0 / 500";
+ ta.parentElement.style.marginBottom="18px";ta.parentElement.appendChild(c);
+ fm.querySelectorAll(".f input,.f textarea").forEach(el=>el.addEventListener("input",()=>{
+  const ok=el.value.trim()!==""&&el.checkValidity();
+  el.parentElement.classList.toggle("ok",ok);if(ok)el.parentElement.classList.remove("bad");
+  if(el===ta){c.textContent=ta.value.length+" / 500";c.classList.remove("pop");void c.offsetWidth;c.classList.add("pop")}
+ }));
+})();
