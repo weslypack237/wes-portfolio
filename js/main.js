@@ -108,3 +108,18 @@ fm.onsubmit=e=>{e.preventDefault();let ok=true;
   if(el===ta){c.textContent=ta.value.length+" / 500";c.classList.remove("pop");void c.offsetWidth;c.classList.add("pop")}
  }));
 })();
+/* ===== Resume: pop-up button + viewer ===== */
+(function(){
+ const sec=document.getElementById("resume"),pop=document.getElementById("cvPop"),
+  dlg=document.getElementById("cvModal"),fr=document.getElementById("cvFrame"),
+  PDF="cv/Elong-Wesly-Ekome-CV.pdf";
+ if(!sec||!pop)return;
+ function check(){const r=sec.getBoundingClientRect();
+  pop.classList.toggle("show",r.top<innerHeight+250&&r.bottom>-60&&!dlg.open)}
+ addEventListener("scroll",check,{passive:true});addEventListener("resize",check);check();
+ document.getElementById("cvView").onclick=()=>{fr.src=PDF+"#view=FitH";dlg.showModal();check()};
+ const close=()=>{dlg.close();fr.src="about:blank";check()};
+ document.getElementById("cvClose").onclick=close;
+ dlg.addEventListener("click",e=>{if(e.target===dlg)close()});
+ dlg.addEventListener("close",()=>{fr.src="about:blank";check()});
+})();
